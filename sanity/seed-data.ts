@@ -162,6 +162,30 @@ export type SeedDifference = {
 
 export const differences: SeedDifference[] = [
   {
+    slug: "how-accurate-are-at-home-dna-tests",
+    number: "00",
+    title: "How Accurate Are At-Home DNA Tests?",
+    intro:
+      "If you are about to buy a DNA test, accuracy is probably your biggest question. The honest answer has two layers, and understanding both will help you choose wisely and read your results correctly.",
+    emoji: "clock",
+    pairs: [
+      {
+        moment: "Two DNA tests, same saliva, two different-sounding results.",
+        oneOfYou:
+          "Analytical accuracy is how correctly the lab reads the genetic markers in your sample. For the markers a reputable test analyses, this is typically very high, often exceeding 99 percent. Accredited laboratories use validated, repeatable methods, so the reading of your raw data is reliable. The key phrase is 'accredited': lab certification, quality controls, and validated processes are what guarantee this precision, which is why the choice of provider matters so much. Reading DNA is the precise part.",
+        theOtherOfYou:
+          "Interpretive accuracy is how meaningfully those markers are translated into insights about ancestry, health, or traits. A test can be near-perfect at reading and still vary widely here. Ancestry accuracy depends heavily on database size and diversity: broad regional estimates tend to be reliable, while highly specific regional breakdowns are more approximate, and they get more precise as reference databases grow, which is why your ancestry results may update. Health and trait insights are most reliable when based on well-established, peer-reviewed research that cites its sources and explains risk as probability, not certainty. These insights reveal predisposition, not diagnosis: an at-home test is a wellness and awareness tool, not a clinical one. Explaining what DNA means is where providers differ.",
+        sweetSpot:
+          "To get accurate, meaningful results, look for a provider that uses accredited, certified laboratories, is transparent about which markers it analyses, cites credible scientific research, explains results clearly including their limitations, and protects your genetic data with strong privacy practices. You control sample quality by following the collection instructions carefully; the provider controls accreditation, marker depth, database quality, and scientific rigour, so choose carefully.",
+      },
+    ],
+    oneLineAnswer:
+      "At-home DNA tests are highly accurate at reading your raw genetic data, often above 99 percent for the markers they analyse, when processed by an accredited lab. Accuracy of the interpretation, however, depends on the depth of markers tested and the quality of the science behind the report. Reading DNA is precise; explaining what it means is where providers differ.",
+    detail:
+      "Why do results sometimes differ? If two companies give you slightly different results, it usually comes down to different markers analysed (each test looks at a different set of genetic points), different reference databases (ancestry estimates depend on the populations a company compares you against), and different interpretation methods (companies apply their own scientific models to the same data). This is normal: the raw DNA is consistent, but the analysis layered on top varies. Several factors influence how dependable your results are: sample quality (a properly collected sample prevents errors), lab accreditation (certified labs deliver consistent, validated readings), marker depth (more relevant markers means richer, more reliable insight), and scientific backing (reports grounded in strong research are more trustworthy). At-home DNA tests are remarkably accurate at reading your genetic code, and the real differences between providers lie in interpretation, marker depth, and scientific rigour. Choose an accredited, transparent, research-backed provider, follow the sample instructions, and read your results as informed guidance rather than absolute fact. Done right, your DNA test is one of the most reliable windows into understanding yourself. FAQ: Are at-home DNA tests accurate? Yes, for reading genetic markers they are highly accurate when processed by accredited labs, and interpretation quality varies by provider. Why did two DNA tests give me different results? Because each analyses different markers, uses different databases, and applies different interpretation models to your raw data. Can I trust health insights from a DNA test? They are reliable for understanding predisposition when based on solid research, but they are not medical diagnoses. Do ancestry results change over time? Yes, as reference databases expand, estimates are refined and may update. What makes one DNA test more accurate than another? Lab accreditation, marker depth, database quality, and the scientific rigour behind the interpretation.",
+    order: 0,
+  },
+  {
     slug: "early-bird-night-owl",
     number: "01",
     title: "Early bird and night owl",

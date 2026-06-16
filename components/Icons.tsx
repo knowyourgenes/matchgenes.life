@@ -8,7 +8,7 @@ const base = {
   strokeLinejoin: "round" as const,
 };
 
-// Interlocking rings — two people overlapping. Coral + teal.
+// Interlocking rings - two people overlapping. Coral + teal.
 export function LogoMark({ size = 34 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" fill="none" aria-hidden>

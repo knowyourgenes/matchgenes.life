@@ -96,7 +96,7 @@ export const homepage = defineType({
     defineField({ name: "howBody", type: "text", rows: 5, group: "how" }),
     defineField({
       name: "scopeLine",
-      title: "Scope guardrail (load-bearing — keep it)",
+      title: "Scope guardrail (load-bearing - keep it)",
       type: "text",
       rows: 3,
       group: "how",

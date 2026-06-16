@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s · matchgenes.life",
   },
   description:
-    "A light, friendly look at why you and your partner are wired so differently — the sleep schedules, the coffee, the spice tolerance, the way the same week hits you both in opposite ways. Real biology behind the small things you tease each other about.",
+    "A light, friendly look at why you and your partner are wired so differently - the sleep schedules, the coffee, the spice tolerance, the way the same week hits you both in opposite ways. Real biology behind the small things you tease each other about.",
   keywords: [
     "why is my partner a night owl",
     "why does coffee not affect my husband",
