@@ -4,6 +4,7 @@ import {
   homepageQuery,
   differencesQuery,
   differenceSlugsQuery,
+  differenceSitemapQuery,
   differenceBySlugQuery,
 } from "./queries";
 
@@ -11,6 +12,11 @@ export type NavLink = { label: string; href: string };
 
 export type BrowseCard = { label: string; recognise?: string; slug?: string };
 export type QuickAnswer = { q: string; a: string; slug?: string };
+
+export type DifferenceSitemapItem = {
+  slug: string;
+  publishedAt: string;
+};
 
 export type DifferenceCard = {
   slug: string;
@@ -110,6 +116,16 @@ export async function getDifferenceSlugs(): Promise<string[]> {
   const client = getClient();
   if (!isSanityConfigured || !client) return [];
   return (await client.fetch<string[]>(differenceSlugsQuery)) ?? [];
+}
+
+export async function getDifferenceSitemapItems(): Promise<
+  DifferenceSitemapItem[]
+> {
+  const client = getClient();
+  if (!isSanityConfigured || !client) return [];
+  return (
+    (await client.fetch<DifferenceSitemapItem[]>(differenceSitemapQuery)) ?? []
+  );
 }
 
 export async function getDifferenceBySlug(
