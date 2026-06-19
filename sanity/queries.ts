@@ -32,6 +32,11 @@ export const differencesQuery = groq`*[_type == "difference"] | order(order asc)
 
 export const differenceSlugsQuery = groq`*[_type == "difference" && defined(slug.current)][].slug.current`;
 
+export const differenceSitemapQuery = groq`*[_type == "difference" && defined(slug.current)]{
+  "slug": slug.current,
+  "publishedAt": coalesce(publishedAt, _updatedAt)
+}`;
+
 export const differenceBySlugQuery = groq`*[_type == "difference" && slug.current == $slug][0] {
   "slug": slug.current,
   number, title, intro, genes, emoji, oneLineAnswer, detail, order,

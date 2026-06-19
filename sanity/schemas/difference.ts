@@ -112,6 +112,13 @@ export const difference = defineType({
       initialValue: 0,
       group: "answer",
     }),
+    defineField({
+      name: "publishedAt",
+      title: "Published at",
+      type: "datetime",
+      initialValue: () => new Date().toISOString(),
+      group: "answer",
+    }),
   ],
   orderings: [
     {
