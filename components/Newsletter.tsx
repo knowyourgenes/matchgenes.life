@@ -3,6 +3,11 @@
 import { useState } from "react";
 import type { HomepageContent } from "../sanity/fetch";
 
+// TODO: this form does not send anything anywhere. There is no
+// /api/subscribe route and no email-service integration in this repo, so
+// every address typed here is discarded. The success message below used to
+// claim the user had subscribed, which was untrue - it has been replaced
+// with honest copy. Wire up a real endpoint or remove the form entirely.
 export default function Newsletter({ content }: { content: HomepageContent }) {
   const [email, setEmail] = useState("");
   const [done, setDone] = useState(false);
@@ -21,8 +26,8 @@ export default function Newsletter({ content }: { content: HomepageContent }) {
               className="newsletter__body"
               style={{ marginTop: 22, fontWeight: 600 }}
             >
-              You&apos;re in. One &apos;that&apos;s so us&apos; difference a
-              week, starting soon.
+              Thanks for your interest. Email signups aren&apos;t switched on
+              yet, so nothing was sent - please check back soon.
             </p>
           ) : (
             <form
